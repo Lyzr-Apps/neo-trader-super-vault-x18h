@@ -1,0 +1,28 @@
+{
+  "agent_name": "Alert Dispatcher Agent",
+  "agent_id": "699ab1096b741ba976f4aa52",
+  "description": "Monitors system events and dispatches real-time notifications for signal triggers, order fills, position exits, risk breaches, and system errors to the in-app alert panel",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alerts": "string",
+    "total_alerts": "string",
+    "unread_count": "string",
+    "critical_count": "string",
+    "latest_alert": "string",
+    "alert_summary": "string",
+    "system_status": "string",
+    "timestamp": "string"
+  },
+  "example_response": {
+    "alerts": "sample string",
+    "total_alerts": "sample string",
+    "unread_count": "sample string",
+    "critical_count": "sample string",
+    "latest_alert": "sample string",
+    "alert_summary": "sample string",
+    "system_status": "sample string",
+    "timestamp": "sample string"
+  }
+}

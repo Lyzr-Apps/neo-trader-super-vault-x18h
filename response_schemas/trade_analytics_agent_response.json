@@ -1,0 +1,40 @@
+{
+  "agent_name": "Trade Analytics Agent",
+  "agent_id": "699ab109f2add1de83c4921d",
+  "description": "Analyzes complete trade journal to generate performance metrics -- win rate, P&L curves, drawdown, strategy-wise breakdown, and actionable improvement suggestions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_pnl": "string",
+    "win_rate": "string",
+    "avg_win": "string",
+    "avg_loss": "string",
+    "profit_factor": "string",
+    "max_drawdown": "string",
+    "sharpe_ratio": "string",
+    "total_trades": "string",
+    "equity_curve": "string",
+    "strategy_breakdown": "string",
+    "monthly_performance": "string",
+    "improvement_suggestions": "string",
+    "best_trades": "string",
+    "worst_trades": "string"
+  },
+  "example_response": {
+    "total_pnl": "sample string",
+    "win_rate": "sample string",
+    "avg_win": "sample string",
+    "avg_loss": "sample string",
+    "profit_factor": "sample string",
+    "max_drawdown": "sample string",
+    "sharpe_ratio": "sample string",
+    "total_trades": "sample string",
+    "equity_curve": "sample string",
+    "strategy_breakdown": "sample string",
+    "monthly_performance": "sample string",
+    "improvement_suggestions": "sample string",
+    "best_trades": "sample string",
+    "worst_trades": "sample string"
+  }
+}

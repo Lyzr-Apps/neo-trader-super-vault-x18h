@@ -9,8 +9,8 @@ import { AgentInterceptorProvider } from '@/components/AgentInterceptorProvider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Next.js App',
-  description: 'Built with Next.js, React, and Tailwind CSS',
+  title: 'AlgoTrade Pro - Automated Algo Trading Platform',
+  description: 'Fully automated algorithmic trading platform with multi-factor analysis, order execution, and position monitoring',
   icons: {
     icon: '/lyzr.png',
   },

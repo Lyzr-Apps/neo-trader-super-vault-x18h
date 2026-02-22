@@ -1,0 +1,38 @@
+{
+  "agent_name": "Order Execution Agent",
+  "agent_id": "699ab10967b05aafe12848dd",
+  "description": "Receives validated trade signals, constructs order payloads with position sizing, places orders via Kotak Neo API, handles order confirmation/rejection, and logs to trade journal",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "order_id": "string",
+    "signal_id": "string",
+    "instrument": "string",
+    "direction": "string",
+    "order_type": "string",
+    "quantity": "string",
+    "price": "string",
+    "stop_loss": "string",
+    "target": "string",
+    "status": "string",
+    "message": "string",
+    "journal_entry": "string",
+    "timestamp": "string"
+  },
+  "example_response": {
+    "order_id": "sample string",
+    "signal_id": "sample string",
+    "instrument": "sample string",
+    "direction": "sample string",
+    "order_type": "sample string",
+    "quantity": "sample string",
+    "price": "sample string",
+    "stop_loss": "sample string",
+    "target": "sample string",
+    "status": "sample string",
+    "message": "sample string",
+    "journal_entry": "sample string",
+    "timestamp": "sample string"
+  }
+}

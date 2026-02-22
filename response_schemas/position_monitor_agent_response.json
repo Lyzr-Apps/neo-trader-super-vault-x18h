@@ -1,0 +1,30 @@
+{
+  "agent_name": "Position Monitor Agent",
+  "agent_id": "699ab109475732710b060c64",
+  "description": "Continuously monitors all open positions against SL, trailing SL, and target levels; auto-exits positions when thresholds breach; updates portfolio-level risk metrics",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "positions": "string",
+    "portfolio_pnl": "string",
+    "total_positions": "string",
+    "drawdown": "string",
+    "risk_exposure": "string",
+    "margin_used": "string",
+    "alerts": "string",
+    "exits_triggered": "string",
+    "timestamp": "string"
+  },
+  "example_response": {
+    "positions": "sample string",
+    "portfolio_pnl": "sample string",
+    "total_positions": "sample string",
+    "drawdown": "sample string",
+    "risk_exposure": "sample string",
+    "margin_used": "sample string",
+    "alerts": "sample string",
+    "exits_triggered": "sample string",
+    "timestamp": "sample string"
+  }
+}

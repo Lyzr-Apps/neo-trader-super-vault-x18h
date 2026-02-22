@@ -1,0 +1,28 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "699ab108e0f4d17f2c6aeead",
+  "description": "Orchestrates multi-factor analysis across all indices; aggregates technicals, sentiment, and Greeks into consolidated trade signals with confidence scores and position sizing recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "signals": "string",
+    "market_summary": "string",
+    "top_signal": "string",
+    "analysis_timestamp": "string",
+    "indices_analyzed": "string",
+    "confidence_threshold": "string",
+    "total_signals_generated": "string",
+    "recommendation": "string"
+  },
+  "example_response": {
+    "signals": "sample string",
+    "market_summary": "sample string",
+    "top_signal": "sample string",
+    "analysis_timestamp": "sample string",
+    "indices_analyzed": "sample string",
+    "confidence_threshold": "sample string",
+    "total_signals_generated": "sample string",
+    "recommendation": "sample string"
+  }
+}
